@@ -94,3 +94,7 @@ python test.py
       -v, --version               show program's version number and exit
 
 Output would be `BOARD_NAME-START_INDEX-END_INDEX.json` (or `BOARD_NAME-ID.json`)
+
+### License
+
+Code from upstream stays under MIT. DF-wu's contributions to this fork use [MITNC-1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) (MIT + No Capture), a source-available license that allows commercial use but excludes AI companies that meet its "Excluded Party" conditions. See [LICENSE](LICENSE) for the scope and both texts.

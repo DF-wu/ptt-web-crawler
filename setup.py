@@ -14,7 +14,7 @@ setup(
     download_url = '',
     keywords = [],
     classifiers = [],
-    license='MIT',
+    license='MIT AND LicenseRef-MITNC-1.1',
     install_requires=[
         'argparse',
         'beautifulsoup4',
